@@ -1,0 +1,7 @@
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Terraform plans
+*.tfplan
